@@ -134,6 +134,15 @@ body {
         margin: 25px 0;
     }
 
+/* Curriculum Images */
+
+.study-card img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+
 
 /* Back link */
 
