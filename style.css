@@ -1797,3 +1797,13 @@ a:hover {
         padding: 20px;
     }
 }
+#phoneNumber {
+    color: white;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+#phoneNumber:hover {
+    color: #d5c5a5;
+}
+
