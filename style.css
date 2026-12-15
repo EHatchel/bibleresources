@@ -1807,3 +1807,31 @@ a:hover {
     color: #d5c5a5;
 }
 
+.phone-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.phone-actions a,
+.phone-actions button {
+    background: #d5c5a5;
+    color: #111;
+    border: none;
+    border-radius: 6px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.phone-actions a:hover,
+.phone-actions button:hover {
+    background: #c3b18e;
+}
+
