@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="stylesheet" href="style.css">
 
@@ -68,23 +69,33 @@ Contact Us
         Feel free to reach out using either of the options below. <br>
     </p>
 
-<div class="contact-info">
-    <a href="tel:9015095755" id="phoneNumber">
-        (901) 509-5755
-    </a>
+<div class="contact-card">
+    <h2>
+        <i class="fa-solid fa-phone"></i>
+        📞Phone Number
+    </h2>
 
-    <div class="phone-actions">
-        <a href="tel:9015095755" title="Call">
-            <i class="fa-solid fa-phone"></i>
+    <div class="contact-info">
+
+        <a href="tel:+19015095755" id="phoneNumber">
+            (901) 509-5755
         </a>
 
-        <a href="sms:9015095755" title="Text">
-            <i class="fa-solid fa-comment-sms"></i>
-        </a>
+        <div class="phone-actions">
 
-        <button onclick="copyPhoneNumber()" title="Copy">
-            <i class="fa-regular fa-copy"></i>
-        </button>
+            <a href="tel:+19015095755" title="Call">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+
+            <a href="sms:+19015095755" title="Text">
+                <i class="fa-solid fa-comment"></i>
+            </a>
+
+            <button onclick="copyPhoneNumber()" title="Copy">
+                <i class="fa-solid fa-copy"></i>
+            </button>
+
+        </div>
     </div>
 </div>
     
@@ -95,6 +106,7 @@ Contact Us
             eternityoverfeelings@gmail.com
         </a>
     </div>
+    
 </section>
 
 <script>
