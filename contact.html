@@ -19,40 +19,51 @@
 
 </head>
 
-<body class="coming-soon-body">
 
-    <main class="coming-soon">
+<section class="contact-section">
+    <h1>Contact Us</h1>
+    <p class="contact-intro">
+        We'd love to hear from you. Feel free to reach out
+        using either of the options below.
+    </p>
 
-        <div class="coming-soon-content">
+    <div class="contact-card">
+        <h2>📞 Phone Number</h2>
 
-            <span class="coming-soon-label">
-                COMING SOON
-            </span>
-
-            <h1>Oops</h1>
-
-            <div class="coming-soon-divider"></div>
-
-            <p class="coming-soon-message">
-                Sorry, this page isn't currently setup.☹️
-            </p>
-
-            <p class="coming-soon-description">
-                Please see the suggestions page if you think this is an error.
-            </p>
-
-            <div class="coming-soon-actions">
-
-                <a href="../index.html" class="coming-soon-button">
-                    <span>←</span> Return to Home
-                </a>
-
-            </div>
-
+        <div class="contact-info">
+            <span id="phoneNumber">(901) 509-5755</span>
+            <button onclick="copyPhoneNumber()">
+                <i class="fa-regular fa-copy"></i> Copy
+            </button>
         </div>
+    </div>
 
-    </main>
+    <div class="contact-card">
+        <h2>✉ Email Address</h2>
 
-</body>
+        <a href="mailto:contact@example.com" class="contact-email">
+            eternityoverfeelings@gmail.com
+        </a>
+    </div>
+</section>
+
+<script>
+function copyPhoneNumber() {
+    const phone = "(901) 509-5755";
+
+    navigator.clipboard.writeText(phone)
+        .then(() => {
+            const button = document.querySelector(
+                ".contact-info button"
+            );
+
+            button.innerHTML = "Copied!";
+
+            setTimeout(() => {
+                button.innerHTML = '<i class="fa-regular fa-copy"></i> Copy';
+            }, 2000);
+        });
+}
+</script>
 
 </html>
